@@ -1,0 +1,26 @@
+root {
+    platform {
+        spi_config {
+            template spi_controller {
+                serviceName = "";
+                match_attr = "";
+                busNum = 0;
+                numCs = 0;
+            }
+
+            controller_0xfe610000 :: spi_controller {
+                busNum = 0;
+                numCs = 1;
+                match_attr = "rockchip_rk3588s_spi_0";
+            }
+
+            controller_0xfe620000 :: spi_controller {
+                match_attr = "rockchip_rk3588s_spi_1";
+                busNum = 1;
+                numCs = 1;
+            }
+        }
+    }
+}
+
+

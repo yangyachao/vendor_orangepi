@@ -1,0 +1,20 @@
+{
+  "parts": {
+    "product_orangepi_5b": {
+      "module_list": [
+        "//vendor/orangepi/orangepi_5b/custom_config:custom_config",
+        "//vendor/orangepi/orangepi_5b/default_app_config:default_app_config",
+        "//vendor/orangepi/orangepi_5b/image_conf:custom_image_conf",
+        "//vendor/orangepi/orangepi_5b/preinstall-config:preinstall-config",
+        "//vendor/orangepi/orangepi_5b/resourceschedule:resourceschedule",
+        "//vendor/orangepi/orangepi_5b/sample:sample_group",
+        "//vendor/orangepi/orangepi_5b/etc:product_etc_conf",
+        "//vendor/orangepi/orangepi_5b/power_config:power_config",
+        "//vendor/orangepi/orangepi_5b/hals/audio:hdf_audio_config",
+        "//vendor/orangepi/orangepi_5b/hals/codec:hdf_codec_config",
+        "//vendor/orangepi/orangepi_5b/hdf_config/uhdf:hdf_config"
+      ]
+    }
+  },
+  "subsystem": "product_orangepi"
+}

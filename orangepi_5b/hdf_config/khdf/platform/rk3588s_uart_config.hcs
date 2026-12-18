@@ -1,0 +1,17 @@
+root {
+    platform {
+        uart_config {
+            template uart_device {
+                serviceName = "";
+                match_attr = "";
+                driver_name = "ttyS";
+                num = 0;
+            }
+
+            device_uart_0x0000 :: uart_device {
+                num = 9;
+                match_attr = "rockchip_rk3588s_uart_1";
+            }
+        }
+    }
+}

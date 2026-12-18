@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Memmgr>
+  <availBufferConfig>
+      <availBuffer>0</availBuffer>
+      <minAvailBuffer>0</minAvailBuffer>
+      <highAvailBuffer>0</highAvailBuffer>
+      <swapReserve>0</swapReserve>
+  </availBufferConfig>
+  <reclaimConfig>
+    <ZswapdParam id="1">
+        <minScore>0</minScore>
+        <maxScore>1000</maxScore>
+        <mem2zramRatio>60</mem2zramRatio>
+        <zram2ufsRatio>10</zram2ufsRatio>
+        <refaultThreshold>50</refaultThreshold>
+    </ZswapdParam>
+  </reclaimConfig>
+  <reclaimPriorityConfig>
+    <killalbeSystemApps>
+      <killableSysApp></killableSysApp>
+    </killalbeSystemApps>
+    <importantBgApps>
+      <importantBgApp>
+            <procName>default</procName>
+            <minPriority>400</minPriority>
+      </importantBgApp>
+    </importantBgApps>
+  </reclaimPriorityConfig>
+  <systemMemoryLevelConfig>
+      <purgeable>1024</purgeable>
+      <moderate>800</moderate>
+      <low>700</low>
+      <critical>600</critical>
+  </systemMemoryLevelConfig>
+  <killConfig>
+      <killLevel id="1">
+          <memoryMB>500</memoryMB>
+          <minPriority>400</minPriority>
+      </killLevel>
+      <killLevel id="2">
+          <memoryMB>400</memoryMB>
+          <minPriority>300</minPriority>
+      </killLevel>
+      <killLevel id="3">
+          <memoryMB>300</memoryMB>
+          <minPriority>200</minPriority>
+      </killLevel>
+      <killLevel id="4">
+          <memoryMB>200</memoryMB>
+          <minPriority>100</minPriority>
+      </killLevel>
+      <killLevel id="5">
+          <memoryMB>100</memoryMB>
+          <minPriority>0</minPriority>
+      </killLevel>
+  </killConfig>
+  <nandLifeConfig>
+    <dailySwapOutQuotaMB>0</dailySwapOutQuotaMB>
+    <totalSwapOutQuotaMB>0</totalSwapOutQuotaMB>
+  </nandLifeConfig>
+  <switchConfig>
+    <bigMemKillSwitch>0</bigMemKillSwitch>
+  </switchConfig>
+</Memmgr>
