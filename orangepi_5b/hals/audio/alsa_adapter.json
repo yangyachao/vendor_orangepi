@@ -2,11 +2,16 @@
     "adapters": [
         {
             "name": "primary",
-            "cardId": "rockchiphdmi",
+            "cardId": "rockchiphdmi0",
             "daiId": ""
         },
         {
-            "name": "primary",
+            "name": "hdmi",
+            "cardId": "rockchiphdmi0",
+            "daiId": ""
+        },
+        {
+            "name": "es8388",
             "cardId": "rockchipes8388",
             "daiId": "",
             "simple_mixer_ctl_volume": {
