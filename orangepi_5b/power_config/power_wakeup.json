@@ -10,7 +10,7 @@
     },
     "touchscreen": {
         "enable": true,
-        "click": 2
+        "click": 1
     },
     "touchpad": {
         "enable": true

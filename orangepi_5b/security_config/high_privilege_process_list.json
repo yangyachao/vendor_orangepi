@@ -16,6 +16,11 @@
             "gid": "root"
         },
         {
+            "name": "hybridspawn",
+            "uid": "root",
+            "gid": "root"
+        },
+        {
             "name": "console",
             "uid": "root"
         },
@@ -92,9 +97,9 @@
             "gid": "root"
         },
         {
-            "name": "vncserver",
+            "name": "sys_installer_sa",
             "uid": "root",
-            "gid": ["root", "shell"]
+            "gid": "root"
         }
     ]
 }

@@ -1,0 +1,105 @@
+{
+  "version": "3.0",
+  "subsystems": [
+    {
+      "subsystem": "hdf",
+      "components": [
+        {
+          "component": "hdf_core",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_bluetooth",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_input",
+          "features": [
+            "drivers_peripheral_input_feature_model = true",
+            "drivers_peripheral_input_feature_support_ddk = true"
+          ]
+        },
+        {
+          "component": "drivers_peripheral_display",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_thermal",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_wlan",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_audio",
+          "features": [
+            "drivers_peripheral_audio_feature_mono_to_stereo = true"
+          ]
+        },
+        {
+          "component": "drivers_peripheral_usb",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_camera",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_clearplay",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_codec",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_power",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_pin_auth",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_user_auth",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_huks",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_memorytracker",
+          "features": []
+        },
+        {
+          "component": "drivers_peripheral_partitionslot",
+          "features": []
+        }
+      ]
+    },
+    {
+      "subsystem": "graphic",
+      "components": [
+        {
+          "component": "graphic_surface",
+          "features": []
+        },
+        {
+          "component": "graphic_surface",
+          "features": []
+        }
+      ]
+    },
+    {
+      "subsystem": "global",
+      "components": [
+        {
+          "component": "font_manager",
+          "features": []
+        }
+      ]
+    }
+  ]
+}
